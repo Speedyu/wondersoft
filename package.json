@@ -1,0 +1,21 @@
+{
+  "name": "workstation-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workstation management system with admin dashboard",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter admin-dashboard dev",
+    "build": "pnpm --filter admin-dashboard build",
+    "preview": "pnpm --filter admin-dashboard preview",
+    "test": "pnpm --filter admin-dashboard test",
+    "lint": "pnpm --filter admin-dashboard lint"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
